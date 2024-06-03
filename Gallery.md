@@ -44,7 +44,7 @@ The plants die when growing near water, or when exposed to rain. Dead plants dro
 
 ## Decoration
 
-A full set of wooden blocks. Blazing bamboo wood is hard enough to use on the stonecutter:
+A full set of wooden blocks. Blazing bamboo wood is hard enough to use in the stonecutter:
 
 ![A full set of wooden decorative blocks. They can be crafted via stonecutting too.](https://i.imgur.com/kIEUcm1.png)
 
